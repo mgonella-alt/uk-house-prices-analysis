@@ -8,6 +8,10 @@
 
 ![Dashboard screenshot](images/dashboard.png)
 
+## My approach
+
+I wanted to separate the headline price rise from the real one, so annual inflation is chained into a price index and applied to every year. Each crash is measured from the previous peak, which gives one consistent rule for how deep it was and how long recovery took. Claude helped with the code and with publishing.
+
 ## At a glance
 
 | Average price | Change since 1953 | Real change | Latest annual growth |
